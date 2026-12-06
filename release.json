@@ -1,7 +1,7 @@
 {
  "schema": "jarvis-map-data-release-v1",
- "tag": "data-1",
- "note": "own map own-map-kk-20261129-box2 (OSM z0-13 近畿〜関東, 国土地理院 heights z9-13) + junction pack junction-jp-20261126-r2",
+ "tag": "data-2",
+ "note": "own map own-map-kk-20261129-box2 (OSM z0-13 近畿〜関東, 国土地理院 heights z9-13) + junction pack junction-jp-20261126-r2 + routing pack own-nav-map-japan-20261126-s10 (own-nav/map big files, nationwide roads from OpenStreetMap ODbL; PLATEAU buildings)",
  "files": [
   {
    "name": "kk.pmtiles",
@@ -37,6 +37,89 @@
    "parts": [
     "part-000",
     "part-001"
+   ]
+  },
+  {
+   "name": "car.bin",
+   "path": "own-nav/map/car.bin",
+   "bytes": 293195328,
+   "sha256": "c903e90e10154ba46a7c4ef5712917c7278ec7945a3914d17aa68d959eb31c6e",
+   "parts": [
+    "part-000",
+    "part-001",
+    "part-002"
+   ]
+  },
+  {
+   "name": "car.bin.extra",
+   "path": "own-nav/map/car.bin.extra",
+   "bytes": 26585196,
+   "sha256": "5e3cd63b6cebc98ff52f5d8e25d85867c51e14f64b0bbdcafa198dc894319c85",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.stops",
+   "path": "own-nav/map/car.bin.stops",
+   "bytes": 5301968,
+   "sha256": "40370e335d0d9fdb594b04e43bb49b3eca50a021139d57df2d2c493ae19860bc",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.elev",
+   "path": "own-nav/map/car.bin.elev",
+   "bytes": 27804160,
+   "sha256": "e3a29a4e5a138312249efc280db371ee2c720dae9929bfaf7731c1842205c42b",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "plateau.bin",
+   "path": "own-nav/map/plateau.bin",
+   "bytes": 16541279,
+   "sha256": "676e9b1a1a2bbb0396ae4861e81b5a0f2d413f8359027672a9d15ae7ff0878a3",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.grade",
+   "path": "own-nav/map/car.bin.grade",
+   "bytes": 10704643,
+   "sha256": "d6577c7b4b277bd115268a9e3bed671e7bef4a1c3fe0dfb9ce77a812c9869291",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "directional-conditions.json",
+   "path": "own-nav/map/directional-conditions.json",
+   "bytes": 5565074,
+   "sha256": "0ad0f05045ecaf37eb7c0e23c45499264f48ba2672ecc9a2f9f3eb37302795cf",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "buildings.bin",
+   "path": "own-nav/map/buildings.bin",
+   "bytes": 87925098,
+   "sha256": "3096c9107f7116d9c99b2402aa7219f1a06b49078e3078ec13b4ed4cbe7fae33",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.lanecount",
+   "path": "own-nav/map/car.bin.lanecount",
+   "bytes": 11287528,
+   "sha256": "c70988e69d9a6f23e195882783085932de6f19f17f93cf4c8f120f1bd1b510e3",
+   "parts": [
+    "part-000"
    ]
   }
  ]

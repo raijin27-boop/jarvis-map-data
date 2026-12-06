@@ -1,0 +1,40 @@
+name: Publish map data release
+# MAP_DATA_GITHUB_20261207: the parts in parts/<name>/ are joined, checked against release.json's sha256 and attached to
+# the release named by release.json's tag, which JARVIS 原付ナビ downloads (its pin own-map-remote.json).
+on:
+  push:
+    branches: [main]
+    paths: ['release.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join, check and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG=$(python3 -c "import json;print(json.load(open('release.json'))['tag'])")
+          mkdir -p out
+          python3 - <<'PY'
+          import hashlib, json, os
+          rel = json.load(open('release.json'))
+          for f in rel['files']:
+              out = os.path.join('out', f['name']); h = hashlib.sha256(); n = 0
+              with open(out, 'wb') as o:
+                  for p in f['parts']:
+                      b = open(os.path.join('parts', f['name'], p), 'rb').read(); o.write(b); h.update(b); n += len(b)
+              assert n == f['bytes'] and h.hexdigest() == f['sha256'], f"{f['name']}: size/sha256 mismatch"
+              print('OK', f['name'], n, f['sha256'])
+          PY
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" out/* --clobber
+          else
+            gh release create "$TAG" out/* --title "$TAG" --notes "Map data for JARVIS 原付ナビ. © OpenStreetMap contributors (ODbL); 国土地理院 (elevation)."
+          fi
+          gh release view "$TAG" --json assets --jq '.assets[] | [.name, .size] | @tsv'

@@ -1,0 +1,43 @@
+{
+ "schema": "jarvis-map-data-release-v1",
+ "tag": "data-1",
+ "note": "own map own-map-kk-20261129-box2 (OSM z0-13 近畿〜関東, 国土地理院 heights z9-13) + junction pack junction-jp-20261126-r2",
+ "files": [
+  {
+   "name": "kk.pmtiles",
+   "path": "own-map/data/kk.pmtiles",
+   "bytes": 323738616,
+   "sha256": "20d24d4f4498e9fc9a828619e368747a0df702decde7455cc08565ccd0c070a1",
+   "parts": [
+    "part-000",
+    "part-001",
+    "part-002",
+    "part-003"
+   ]
+  },
+  {
+   "name": "terrain.pmtiles",
+   "path": "own-map/terrain.pmtiles",
+   "bytes": 585917054,
+   "sha256": "760e60f4188d1ab1e7da8093547d470ffcb398fe487905b516d5a8d56af9b519",
+   "parts": [
+    "part-000",
+    "part-001",
+    "part-002",
+    "part-003",
+    "part-004",
+    "part-005"
+   ]
+  },
+  {
+   "name": "junctions.sqlite",
+   "path": "junction-view/junctions.sqlite",
+   "bytes": 165789696,
+   "sha256": "aeb6ea22e334f46b6eaa266dcd9522d34e52eccecf35f279bc061b81e1864b8c",
+   "parts": [
+    "part-000",
+    "part-001"
+   ]
+  }
+ ]
+}

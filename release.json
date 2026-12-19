@@ -1,15 +1,21 @@
 {
  "schema": "jarvis-map-data-release-v1",
- "tag": "data-3",
- "note": "directional-conditions.json from JARVIS-SPEED core check rev 772 (DESIGNATED_ALL_20261216: JARTIC designated directions read again nationwide). Other files stay in data-2.",
+ "tag": "data-4",
+ "note": "terrain.pmtiles with every road's own even level burnt in (JARVIS-SPEED ROAD_LEVEL_20261219, own-map-kk-20261219-level). Other files stay in data-2 / data-3.",
  "files": [
   {
-   "name": "directional-conditions.json",
-   "path": "own-nav/map/directional-conditions.json",
-   "bytes": 5674492,
-   "sha256": "1e37b6a9f2b37f519872c2c01122c1eda82bf76a9397a3215b122006c0312f86",
+   "name": "terrain.pmtiles",
+   "path": "own-map/terrain.pmtiles",
+   "bytes": 586154115,
+   "sha256": "b89a26c44b66b6053b71ab0484e306861f64fbbe76e5c728a74bb3dee78779b4",
    "parts": [
-    "part-000"
+    "part-000",
+    "part-001",
+    "part-002",
+    "part-003",
+    "part-004",
+    "part-005",
+    "part-006"
    ]
   }
  ]

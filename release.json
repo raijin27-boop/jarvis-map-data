@@ -1,15 +1,21 @@
 {
  "schema": "jarvis-map-data-release-v1",
- "tag": "data-5",
- "note": "car.bin.stops rebuilt on the same roads (JARVIS-SPEED STOPS rev 3, 2026-12-22, own-nav-map-japan-20261222-s11): JARTIC typeD 2026年10月, 進入方向 picks the approach, abolished stops left out. Other files stay in data-2 / data-3 / data-4.",
+ "tag": "data-6",
+ "note": "terrain.pmtiles: ROAD_GRADE_20261230 -- the ordinary roads' small ups and downs levelled over the whole pack (JARVIS-SPEED data room, branch jarvis/own-map-pack-kk-20261230-grade; castles' ground, tunnels and expressways' own lines as in data-4). Goes with the app's terrain-flat.pmtiles 9c4662b9. Other files stay in data-2 / data-3 / data-5.",
  "files": [
   {
-   "name": "car.bin.stops",
-   "path": "own-nav/map/car.bin.stops",
-   "bytes": 5495932,
-   "sha256": "e6d8b10ba5c89bb0cc26765377108dca38ef45cacbd6087e0aa7044b5e6154d9",
+   "name": "terrain.pmtiles",
+   "path": "own-map/terrain.pmtiles",
+   "bytes": 582329652,
+   "sha256": "4279c32d2494e6309d42bfa09024a416d6d6867bd2cd13e5f302953a942e9941",
    "parts": [
-    "part-000"
+    "part-000",
+    "part-001",
+    "part-002",
+    "part-003",
+    "part-004",
+    "part-005",
+    "part-006"
    ]
   }
  ]

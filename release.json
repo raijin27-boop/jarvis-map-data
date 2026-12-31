@@ -1,21 +1,84 @@
 {
  "schema": "jarvis-map-data-release-v1",
- "tag": "data-6",
- "note": "terrain.pmtiles: ROAD_GRADE_20261230 -- the ordinary roads' small ups and downs levelled over the whole pack (JARVIS-SPEED data room, branch jarvis/own-map-pack-kk-20261230-grade; castles' ground, tunnels and expressways' own lines as in data-4). Goes with the app's terrain-flat.pmtiles 9c4662b9. Other files stay in data-2 / data-3 / data-5.",
+ "tag": "data-7",
+ "note": "Build 149 (2027-01-01): roads own-nav-map-japan-20261126-s10a3 (audited against the police data, 307 added roads) and kk.pmtiles with the lane counts. Other files stay in data-3 / data-5 / data-6.",
  "files": [
   {
-   "name": "terrain.pmtiles",
-   "path": "own-map/terrain.pmtiles",
-   "bytes": 582329652,
-   "sha256": "4279c32d2494e6309d42bfa09024a416d6d6867bd2cd13e5f302953a942e9941",
+   "name": "kk.pmtiles",
+   "path": "own-map/data/kk.pmtiles",
+   "bytes": 350106172,
+   "sha256": "9e38aa2caba9fcc3cb931f6a2d15f5e032611f451547d22eb321a9b4568cd435",
    "parts": [
     "part-000",
     "part-001",
     "part-002",
-    "part-003",
-    "part-004",
-    "part-005",
-    "part-006"
+    "part-003"
+   ]
+  },
+  {
+   "name": "car.bin",
+   "path": "own-nav/map/car.bin",
+   "bytes": 293204520,
+   "sha256": "b9260eb1586663bc6ab5573983cf5817b4a99b261288a0dc5a2103cb52dc4594",
+   "parts": [
+    "part-000",
+    "part-001",
+    "part-002",
+    "part-003"
+   ]
+  },
+  {
+   "name": "car.bin.extra",
+   "path": "own-nav/map/car.bin.extra",
+   "bytes": 26585984,
+   "sha256": "9da8edea4c5e65cb891e1c6112d0b8a95b8112cddbae33a6eadd66fcb579808f",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.stops",
+   "path": "own-nav/map/car.bin.stops",
+   "bytes": 5495932,
+   "sha256": "ab8f8ec0e4a473ca2f96cee1cb0b7d288cc3189b4e4d147f11a72441c60fa3b7",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.elev",
+   "path": "own-nav/map/car.bin.elev",
+   "bytes": 27805038,
+   "sha256": "1815c0b3a2bad45f5021e0210cb88d651ebeaedb9a8f6f673fb14de83dc67f24",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.grade",
+   "path": "own-nav/map/car.bin.grade",
+   "bytes": 10704977,
+   "sha256": "41fc83a92a9b47c33888201541d7c156a9fd8334b51e6758c50131107019a150",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "directional-conditions.json",
+   "path": "own-nav/map/directional-conditions.json",
+   "bytes": 5674494,
+   "sha256": "cdbe68f2f7e4230e01fe01c5a33a22f46cebfa2c3a84bc2351a2b7c180d166a8",
+   "parts": [
+    "part-000"
+   ]
+  },
+  {
+   "name": "car.bin.lanecount",
+   "path": "own-nav/map/car.bin.lanecount",
+   "bytes": 11287648,
+   "sha256": "d1cdd64c8035e9d79ed9dd3ade332bffe4478014013b56a9c4a8076f86c1582d",
+   "parts": [
+    "part-000"
    ]
   }
  ]
